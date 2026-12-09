@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TheInternetCQCSuite" verbose="1">
+    <test name="All20StepsRegression">
+        <classes>
+            <class name="com.example.internet.tests.NavigationAndAuthTest"/>
+            <class name="com.example.internet.tests.FormControlsTest"/>
+            <class name="com.example.internet.tests.AlertsFramesWindowsTest"/>
+            <class name="com.example.internet.tests.InteractionsAndMediaTest"/>
+        </classes>
+    </test>
+</suite>
